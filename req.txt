@@ -1,1 +1,1 @@
-req is 1L
+min bal is 1cr
